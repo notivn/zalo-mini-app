@@ -1,5 +1,8 @@
 # Zalo Mini App — bộ skill cho AI agent
 
+[![kit-check](https://github.com/notivn/zalo-mini-app/actions/workflows/kit-check.yml/badge.svg)](https://github.com/notivn/zalo-mini-app/actions/workflows/kit-check.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 Bộ quy chuẩn và tài liệu tra cứu giúp AI coding agent (Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Amp, Windsurf...) xây dựng Zalo Mini App **đúng nền tảng, an toàn dữ liệu và qua được vòng duyệt của Zalo**. Nội dung được kiểm chứng với tài liệu chính thống ngày 2026-11-27 — xem [`.agents/SOURCES.md`](.agents/SOURCES.md).
 
 ## Có gì bên trong
@@ -70,3 +73,9 @@ Trong Claude Code: `/zmp-scaffold`, `/zmp-feature <mô tả>`, `/zmp-screen <mà
 - Sửa luật quét tự động ở `.agents/scripts/zmp-rules.mjs` (hook và CLI dùng chung).
 - Rà lại khi `zmp-sdk`/`zmp-ui` lên phiên bản minor mới, khi Zalo đổi chính sách kiểm duyệt, hoặc khi luật dữ liệu cá nhân thay đổi — quy tắc ở `.agents/SOURCES.md` §6.
 - Nội dung pháp lý chỉ để tham khảo, không thay tư vấn luật sư.
+
+## Giấy phép
+
+[MIT](LICENSE) — miễn phí cho mọi người: dùng, sửa, chia sẻ, kể cả cho dự án thương mại; chỉ cần giữ lại thông báo bản quyền trong file `LICENSE`.
+
+Giấy phép áp dụng cho nội dung của bộ kit. "Zalo", "Zalo Mini App", `zmp-sdk`, `zmp-ui`, tài liệu và chính sách trích dẫn thuộc về chủ sở hữu tương ứng; bộ kit là dự án cộng đồng, không phải sản phẩm chính thức của Zalo.
