@@ -1,0 +1,25 @@
+name: kit-check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Syntax check scripts and hooks
+        run: |
+          for f in .agents/scripts/*.mjs .claude/hooks/*.mjs; do node --check "$f"; done
+      - name: Skills mirror (.claude/skills) in sync with .agents/skills
+        run: node .agents/scripts/sync-skills.mjs --check
+      - name: Validate kit (frontmatter, links, AGENTS.md size, rule engine)
+        run: node .agents/scripts/validate-kit.mjs
